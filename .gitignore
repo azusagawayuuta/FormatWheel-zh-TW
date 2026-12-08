@@ -10,3 +10,5 @@ mac-src/
 Tools/
 publish/
 *.user
+macbuild/*
+!macbuild/scripts/

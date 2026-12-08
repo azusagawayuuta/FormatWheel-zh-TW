@@ -65,6 +65,24 @@ if let out = flag("--banner") {
     }
 }
 
+if let id = flag("--run") {
+    // Hidden test mode: FormatWheel --run <action id> <file>… runs one action like a wheel drop would.
+    let files = Array(paths(after: "--run").dropFirst())
+    runBlocking {
+        var failed: Int32 = 0
+        for file in files {
+            do {
+                let r = try await Engine.runOne(id, file, progress: { _ in })
+                print("OK  \(file.lastPathComponent) → \(r.outputs.map(\.lastPathComponent).joined(separator: ", "))\(r.note.map { "  [\($0)]" } ?? "")\(r.clip.map { "  clip:\($0.prefix(40).replacingOccurrences(of: "\n", with: " "))" } ?? "")")
+            } catch {
+                print("ERR \(file.lastPathComponent): \(error.localizedDescription)")
+                failed = 1
+            }
+        }
+        return failed
+    }
+}
+
 if let out = flag("--icon") {
     _ = NSApplication.shared
     let pixels = flag("--px").flatMap(Int.init) ?? 1024

@@ -1,0 +1,20 @@
+格式輪盤 Mac 版使用的第三方元件
+==============================
+
+原作
+・FormatWheel（Mac 版）by Elise616（MIT）：https://github.com/Elise616/FormatWheel
+
+FormatWheel.app/Contents/Helpers（自行從原始碼編譯，靜態連結，arm64、macOS 14 以上）
+・FFmpeg 9.1（LGPL 2.1 以上版本建置，未啟用任何 GPL 元件）：授權見「原始碼/FFmpeg-LICENSE.txt」
+  內含編碼器：
+  ・LAME 4.0（LGPL）
+  ・Opus 1.6.1（BSD）
+  ・libvpx 1.17.0（BSD）
+  ・SVT-AV1 4.3.0（BSD-3-Clause-Clear）
+  ・libwebp 1.6.0（BSD）
+・cwebp（libwebp 1.6.0，BSD），內含 libpng 1.6.59（PNG Reference Library License）
+依 LGPL 規定，以上全部的原始碼都附在「原始碼」資料夾；編譯腳本見 GitHub repo 的 macbuild/scripts/build-tools.sh。
+
+FormatWheel.app/Contents/Library
+・LibreOffice 26.8.3（MPL 2.0），The Document Foundation 官方 Apple 晶片版，未修改、保留官方簽名。
+  授權見 LibreOffice.app/Contents/Resources/LICENSE.html 等。

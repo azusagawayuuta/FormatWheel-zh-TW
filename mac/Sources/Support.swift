@@ -99,14 +99,19 @@ enum Shell {
         defer { lock.unlock() }
         if let hit = found[name] { return hit }
         let sidecar = Bundle.main.bundleURL.deletingLastPathComponent().appendingPathComponent("FormatWheel Tools", isDirectory: true)
-        let bundled: URL?
+        // Tools shipped inside the app come first: Contents/Helpers (ffmpeg, ffprobe, cwebp) and
+        // Contents/Library/LibreOffice.app; then a "FormatWheel Tools" folder next to the app; then Homebrew.
+        let contents = Bundle.main.bundleURL.appendingPathComponent("Contents", isDirectory: true)
+        let bundled: [URL]
         switch name {
         case "soffice":
-            bundled = sidecar.appendingPathComponent("LibreOffice.app/Contents/MacOS/soffice")
+            bundled = [contents.appendingPathComponent("Library/LibreOffice.app/Contents/MacOS/soffice"),
+                       sidecar.appendingPathComponent("LibreOffice.app/Contents/MacOS/soffice"),
+                       URL(fileURLWithPath: "/Applications/LibreOffice.app/Contents/MacOS/soffice")]
         default:
-            bundled = sidecar.appendingPathComponent(name)
+            bundled = [contents.appendingPathComponent("Helpers/\(name)"), sidecar.appendingPathComponent(name)]
         }
-        let candidates = (bundled.map { [$0.path] } ?? []) + searchPaths.map { "\($0)/\(name)" }
+        let candidates = bundled.map(\.path) + searchPaths.map { "\($0)/\(name)" }
         let path = candidates.first { FileManager.default.isExecutableFile(atPath: $0) }
         found[name] = path
         return path

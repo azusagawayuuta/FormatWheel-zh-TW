@@ -1,0 +1,35 @@
+格式輪盤 Mac 繁體中文版 1.1.0（Apple 晶片）
+==========================================
+
+拖著檔案按一下 ⇧ Shift，螢幕上就會出現輪盤；朝格子的方向甩過去、放開滑鼠，就幫你轉好檔案，存在原檔案旁邊。
+
+這一版把 FFmpeg、WebP 編碼器和 LibreOffice 都放進 app 裡了，不用另外安裝 Homebrew 或任何東西，所有格子都能直接用。
+
+
+一、安裝
+--------
+1. 把「FormatWheel」拖進旁邊的「Applications（應用程式）」資料夾。
+2. 第一次開啟時，macOS 會提示「無法驗證開發者」。這是個人做的免費小工具，沒有向蘋果付費做公證，不是病毒。
+   ・macOS 14：在「應用程式」裡右鍵點 FormatWheel →「開啟」→ 再點「開啟」。
+   ・macOS 15 以後：先雙擊一次，然後到「系統設定 → 隱私與安全性」，往下拉，點「仍要開啟」。
+   ・還是不行：打開「終端機」，貼上這一行按 Return：
+     xattr -dr com.apple.quarantine /Applications/FormatWheel.app
+3. 開啟後，選單列會出現一個小輪盤圖示，並自動演示一次。
+
+
+二、怎麼用
+----------
+1. 在 Finder 或桌面上拖住檔案（先別放開），拖動時按一下 ⇧ Shift。
+2. 朝想要的格子方向移動滑鼠，放開 → 開始轉換。
+   ・移回中間再放開 = 取消。
+   ・輪盤開著時再按一下 Shift = 切換「格式轉換／工具」兩頁。
+3. 不想拖曳：選單列圖示 →「選擇檔案開啟輪盤…」，用滑鼠點格子。
+
+
+三、系統需求
+------------
+・macOS 14 以上，Apple 晶片（M1 以後）。Intel Mac 不適用。
+・全部在本機轉換，不連網、不上傳。
+
+原作：Elise616/FormatWheel（MIT）https://github.com/Elise616/FormatWheel
+繁體中文版：https://github.com/azusagawayuuta/FormatWheel-zh-TW

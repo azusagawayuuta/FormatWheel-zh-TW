@@ -1,4 +1,4 @@
-> 這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel) 的繁體中文版。繁體中文版的 app 可在本 repo 的 [Releases](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0) 下載 `FormatWheel-Mac-zh-TW-1.0.0.zip`；下方的 .dmg 連結是原作的簡體中文版。
+> 這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel) 的繁體中文版。繁體中文版的 app 可在本 repo 的 [Releases](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0) 下載 `FormatWheel-Mac-zh-TW-1.1.0-AppleSilicon.dmg`（Apple 晶片，內建所有工具）；下方的 .dmg 連結是原作的簡體中文版。
 
 <p align="center">
   <img src="docs/media/icon.png" width="128" height="128" alt="格式輪盤">
@@ -111,13 +111,9 @@
   </tr>
 </table>
 
-## 可選：裝上更多「彈藥」
+## 內建全部「彈藥」
 
-WebP 需要 cwebp；AVIF、WebM、MP3、Opus、影片變速、音訊單聲道 / 響度統一 / 倍速需要 ffmpeg。沒裝時這些格子顯示「未裝備」，其他格子照常能用。裝了 [Homebrew](https://brew.sh) 的話一行搞定：
-
-```bash
-brew install ffmpeg webp
-```
+繁體中文版 1.1.0 起，FFmpeg（含 MP3、Opus、WebM、AVIF 編碼器）、cwebp 和 LibreOffice 都放在 app 裡（`Contents/Helpers`、`Contents/Library`），不用另外安裝 Homebrew，所有格子都能直接用。打包方式見 repo 根目錄的 `macbuild/scripts/`。
 
 ## 設定
 

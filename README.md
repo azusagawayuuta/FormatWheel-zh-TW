@@ -6,7 +6,7 @@
 
 ## 下載
 - **Windows**：`FormatWheel-Windows-1.0.zip`
-- **Mac**（繁體中文版，macOS 14 以上）：`FormatWheel-Mac-zh-TW-1.0.0.zip`，原始碼在 `mac/`。第一次開啟被擋時，見 `mac/README.md` 的「安裝」。
+- **Mac**（繁體中文版，macOS 14 以上，Apple 晶片）：`FormatWheel-Mac-zh-TW-1.1.0-AppleSilicon.dmg`。FFmpeg、cwebp、LibreOffice 都已內建，不用另外安裝。原始碼在 `mac/`，打包腳本在 `macbuild/scripts/`。第一次開啟被擋時，見 DMG 裡的「使用說明.txt」。
 
 都在 [Releases v1.0](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0)。Windows 版解壓縮後雙擊 `FormatWheel.exe`：
 
@@ -21,6 +21,7 @@
 | `src/FormatWheel.Windows` | WPF + 系統匣外殼 |
 | `src/FormatWheel.MacTest` | 在 Mac 上測試 Core 用的主控台 |
 | `發佈文件/` | 使用說明、測試清單、第三方授權（會打包進 zip） |
+| `macbuild/scripts/` | Mac 版：編譯 LGPL FFmpeg／cwebp（`build-tools.sh`）、打包 DMG（`package-mac.sh`） |
 | `setup-tools.ps1` | 從 `downloads/` 準備 `Tools`（FFmpeg、LibreOffice、摳圖模型） |
 | `package.ps1` | publish 並打包成 zip |
 
