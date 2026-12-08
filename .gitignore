@@ -1,0 +1,12 @@
+.DS_Store
+._*
+.nuget/
+.dotnet-home/
+bin/
+obj/
+downloads/
+交付/
+mac-src/
+Tools/
+publish/
+*.user

@@ -1,0 +1,25 @@
+格式輪盤 Windows 版使用的第三方元件
+==================================
+
+原作
+・FormatWheel（Mac 版）by Elise616（MIT）：https://github.com/Elise616/FormatWheel
+  授權全文見「原作授權（MIT）.txt」。
+
+Tools 資料夾
+・FFmpeg 9.1（LGPL 2.1 以上版本建置）：Tools\ffmpeg\LICENSE.txt
+  依 LGPL 規定，對應的原始碼附在「原始碼\ffmpeg-9.1.tar.xz」。
+・LibreOffice（MPL 2.0）：Tools\LibreOffice\LICENSE.html、license.txt、NOTICE
+  為了縮小體積，發佈版移除了拼字字典（英文以外）、介面翻譯（繁中、簡中、英文以外）和離線說明；不影響轉檔。
+・IS-Net（isnet-general-use.onnx，Apache License 2.0）：https://github.com/xuebinqin/DIS ，模型檔取自 https://github.com/danielgatis/rembg
+
+程式內含的程式庫（打包在 FormatWheel.exe 裡）
+・.NET 10 執行階段（MIT）
+・SkiaSharp（MIT）
+・Magick.NET／ImageMagick（Apache 2.0／ImageMagick License）
+・PDFsharp 6.2.4（MIT）
+・PdfPig（Apache 2.0）
+・PDFtoImage（MIT）與 PDFium（BSD-3-Clause／Apache 2.0）
+・ONNX Runtime（MIT）
+・MetadataExtractor（Apache 2.0）
+・HtmlAgilityPack（MIT）
+・NAudio（MIT）
