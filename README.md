@@ -2,7 +2,7 @@
 
 拖著檔案按一下 Shift，螢幕上出現輪盤；朝格子方向拖過去、放開，就把檔案轉好存在原檔旁邊。
 
-這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel)（macOS，MIT）的繁體中文版與 Windows 移植版。Windows 版，照 Swift 原始碼一比一改寫成 C#（.NET 10、WPF、SkiaSharp）。輪盤外觀、GTA 風格圖示、音效和轉檔功能都和 Mac 版相同。
+這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel)（macOS，MIT）的繁體中文版與 Windows 移植版。Windows 版照 Swift 原始碼一比一改寫成 C#（.NET 10、WPF、SkiaSharp）。輪盤外觀、GTA 風格圖示、音效和轉檔功能都和 Mac 版相同。
 
 ## 下載
 - **Windows**：`FormatWheel-Windows-1.0.zip`
