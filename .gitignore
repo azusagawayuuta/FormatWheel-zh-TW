@@ -12,3 +12,5 @@ publish/
 *.user
 macbuild/*
 !macbuild/scripts/
+交接-*.md
+移植計畫.md
