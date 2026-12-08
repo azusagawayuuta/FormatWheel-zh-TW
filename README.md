@@ -8,7 +8,7 @@
 - **Windows**：`FormatWheel-Windows-1.0.zip`
 - **Mac**（繁體中文版，macOS 14 以上）：`FormatWheel-Mac-zh-TW-1.0.0.zip`，原始碼在 `mac/`。第一次開啟被擋時，見 `mac/README.md` 的「安裝」。
 
-都在 [Releases v1.0](https://github.com/azusagawayuuta/FormatWheel-Windows/releases/tag/v1.0)。Windows 版解壓縮後雙擊 `FormatWheel.exe`：
+都在 [Releases v1.0](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0)。Windows 版解壓縮後雙擊 `FormatWheel.exe`：
 
 - 不用另外安裝 .NET、FFmpeg 或 LibreOffice，全部都在 `Tools` 資料夾裡。
 - 使用方法見 `發佈文件/使用說明.txt`。

@@ -1,4 +1,4 @@
-> 這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel) 的繁體中文版。繁體中文版的 app 可在本 repo 的 [Releases](https://github.com/azusagawayuuta/FormatWheel-Windows/releases/tag/v1.0) 下載 `FormatWheel-Mac-zh-TW-1.0.0.zip`；下方的 .dmg 連結是原作的簡體中文版。
+> 這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel) 的繁體中文版。繁體中文版的 app 可在本 repo 的 [Releases](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0) 下載 `FormatWheel-Mac-zh-TW-1.0.0.zip`；下方的 .dmg 連結是原作的簡體中文版。
 
 <p align="center">
   <img src="docs/media/icon.png" width="128" height="128" alt="格式輪盤">
@@ -129,7 +129,7 @@ brew install ffmpeg webp
 
 ## Windows 版
 
-完整移植的 Windows 版（含 Shift 手勢輪盤，附帶 FFmpeg、LibreOffice）在本 repo 根目錄的 `src/`，下載見 [Releases](https://github.com/azusagawayuuta/FormatWheel-Windows/releases/tag/v1.0)。
+完整移植的 Windows 版（含 Shift 手勢輪盤，附帶 FFmpeg、LibreOffice）在本 repo 根目錄的 `src/`，下載見 [Releases](https://github.com/azusagawayuuta/FormatWheel-zh-TW/releases/tag/v1.0)。
 
 ## 從原始碼構建
 
