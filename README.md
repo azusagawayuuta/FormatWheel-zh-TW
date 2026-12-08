@@ -5,7 +5,7 @@
 這是 [Elise616/FormatWheel](https://github.com/Elise616/FormatWheel)（macOS，MIT）的 Windows 移植版，照 Swift 原始碼一比一改寫成 C#（.NET 10、WPF、SkiaSharp）。輪盤外觀、GTA 風格圖示、音效和轉檔功能都和 Mac 版相同。
 
 ## 下載
-到 [Releases](../../releases) 下載 `格式輪盤-Windows-1.0.zip`，解壓縮後雙擊 `FormatWheel.exe`。
+到 [Releases](../../releases) 下載 `FormatWheel-Windows-1.0.zip`，解壓縮後雙擊 `FormatWheel.exe`。
 
 - 不用另外安裝 .NET、FFmpeg 或 LibreOffice，全部都在 `Tools` 資料夾裡。
 - 使用方法見 `發佈文件/使用說明.txt`。
